@@ -1,0 +1,241 @@
+{
+    "name": "Sayandip Paul",
+    "frontimagepath": "img/sayandip_paul_formal.png",
+    "oneline": "Full Stack Developer | Former Intern @CPC Education | SMIT Hackathon Winner's | AI and ML Learner | 500+ Dsa Problem Solved | Problem Solver | Contributor and Mentor in Open Source",
+    "cvlink": "https://drive.google.com/file/d/1Bj0JzAO2602HnAt-dgxhY8RWGDAyILsu/view?usp=drive_link",
+
+
+
+
+    "bgimagepath": "img/my profile back image .png",
+    "about_oneliner": "Full Stack Web Developer, Data Scientist and Analyst ",
+    "email": "sayandip126@gmail.com",
+    "phone": "+91 8777425126",
+    "address": "Belgharia,Kolkata-700056",
+    "bday": "31st July,2003",
+    "degree": "B.tech(Pursuing)",
+    "designation": "Student",
+    "freelance": "Available , Open to Work",
+"description": "I am a fourth-year engineering student passionate about software development, with a deep interest in Artificial Intelligence and Machine Learning. Over the past few years, I have immersed myself in various facets of technology—from attending webinars and seminars on AI/ML and web development to actively participating in hands-on projects, open-source initiatives, and internships.\n\nAs a freelance web developer, I have built user-friendly and functional websites, sharpening my frontend and backend skills. I recently completed a six-month internship at CPC Education, where I deepened my technical foundation and team collaboration experience.\n\nCurrently, I am actively building AI/ML projects while strengthening my knowledge of tools like Python, Pandas, NumPy, OpenCV, Matplotlib, and Seaborn. This complements my solid programming background and interest in real-world problem solving using data-driven technologies.\n\nOn the other hand, I am also focused on mastering Data Structures and Algorithms (DSA) through a self-driven 100 Days of Code challenge, where I’ve solved over 500+ problems on platforms like GeeksforGeeks and LinkedIn. My DSA foundation covers all major and advanced topics including arrays, strings, linked lists, trees, graphs, dynamic programming, heaps, and more.\n\nI’ve been fortunate to win multiple hackathons, such as SMIT Hackathon and JIS College Rahara Ramakrishna Mission Hackathon, and have proudly represented my college at national-level events like Smart India Hackathon (SIH'23) and Hack4Bengal. I’ve also contributed to open-source projects, including my participation in JWOC’24, where I collaborated with a diverse and global developer community.",
+
+
+
+
+    "education": [
+      {
+        "degree": "B.Tech",
+        "institute": "Kalyani Government Engineering College",
+        "year": "2022 - 2026",
+        "details": "Currently in 4th year, Department of Information Technology, CGPA: 8.6"
+
+      }
+      , {
+        "degree": "Higher Secondary",
+        "institute": "B T Road Govt Sponsored H S School",
+        "year": "2019 - 2021",
+        "details": "Completed Higher Secondary Education with a focus on Science, Percentage: 89.2"
+      },
+      {
+        "degree": "Secondary",
+        "institute": "Baranagar Ramakrishna Mission Ashrama High School",
+        "year": "2009-2019",
+        "details": "Completed Secondary Education, Percentage: 91.3"
+      }],
+
+
+    "experience": [
+      {
+        "company": "CPC Education",
+        "position": "Web Development Intern",
+        "duration": "Jan 2023 - June 2023",
+        "details": "Built a full-stack coaching management system with separate platforms for students and admin. Automated fee receipt generation (PDF) and email delivery using Gmail API. Enabled course exploration, admission requests, student dashboards, and admin control panel."
+      }, {
+        "company": "Mathopia",
+        "position": "Freelance Web Developer",
+        "duration": "June 2024 - Dec 2024",
+        "details": "Developed Admin Panel (batch creation, exam control, Google Drive integration for videos/notes).Built Student Panel (notes & video access, MCQ exams, result charts).Implemented real-time updates using Socket.io.Designed visual performance charts with Chart.js.Secured the platform with role-based authentication using JWT.Deployed the project for testing and demo purposes."
+      }
+    ],
+
+    "Tech_stacks": [{
+      "name": "HTML",
+      "proficiency": "Intermediate"
+    },
+    {
+      "name": "CSS",
+      "proficiency": "Intermediate"
+    },
+    {
+      "name": "JavaScript",
+      "proficiency": "Intermediate"
+    },
+    {
+      "name": "PHP",
+      "proficiency": "Beginner"
+    },
+    {
+      "name": "MySQL",
+      "proficiency": "Intermediate"
+    },
+    {
+      "name": "Java",
+      "proficiency": "Intermediate"
+    },
+    {
+      "name": "Python",
+      "proficiency": "Intermediate"
+    }, {
+      "name": "C",
+      "proficiency": "Intermediate"
+    }, {
+      "name": "C++",
+      "proficiency": "Advanced"
+    }, {
+      "name": "ReactJS",
+      "proficiency": "Intermediate"
+    }, {
+      "name": "NodeJS",
+      "proficiency": "Advanced"
+    }, {
+      "name": "ExpressJS",
+      "proficiency": "Advanced"
+    }, {
+      "name": "MongoDB",
+      "proficiency": "Intermediate"
+    }, {
+      "name": "Git",
+      "proficiency": "Intermediate"
+    }, {
+      "name": "GitHub",
+      "proficiency": "Intermediate"
+    }, {
+      "name": "Bootstrap",
+      "proficiency": "Intermediate"
+    }
+      , {
+      "name": "Data Structures and Algorithms",
+      "proficiency": "Intermediate"
+    }, {
+      "name": "Pandas",
+      "proficiency": "Intermediate"
+    }, {
+      "name": "NumPy",
+      "proficiency": "Intermediate"
+    }, {
+      "name": "Matplotlib",
+      "proficiency": "Intermediate"
+    }, {
+      "name": "Seaborn",
+      "proficiency": "Intermediate"
+    }, {
+      "name": "OpenCV",
+      "proficiency": "Beginner"
+    }, {
+      "name": "Machine Learning",
+      "proficiency": "Beginner"
+    },
+    {
+      "name": "Scikit-learn",
+      "proficiency": "Beginner"
+    },
+    {
+      "name": "System Design",
+      "proficiency": "Beginner"
+    }
+
+    ],
+
+
+    "skills": [
+      "Full Stack Web Development",
+      "Data Structures and Algorithms",
+      "AI and Machine Learning",
+      "Data Analysis and Visualization",
+      "Open Source Contribution",
+      "Team Collaboration",
+      "Effective Communication",
+      "Computer Fundamentals",
+      "Time Management"
+    ],
+
+    "projects": 
+      [
+  {
+    "title": "BudgetSphere",
+    "description": "AI-powered personal finance assistant with Gmail and PDF integration for expense tracking, categorization, and investment planning.",
+    "demoLink": "https://budget-sphere.onrender.com",
+    "githubLink": "https://github.com/sayandippaul/Budget-sphere-"
+  },
+  {
+    "title": "Mathopia",
+    "description": "Gamified math learning platform with quizzes, leaderboards, and personalized practice for students.",
+    "demoLink": "https://mathopia-inky.vercel.app/",
+    "githubLink": "https://github.com/sayandippaul/Mathopia"
+  },
+  {
+    "title": "Snake & Ladder",
+    "description": "Multiplayer Snake & Ladder game built with Java, featuring real-time interaction and object-oriented design.",
+    "demoLink": "https://ludo-42e3.onrender.com/",
+    "githubLink": "https://github.com/sayandippaul/snake-and-ladder"
+  },
+  {
+    "title": "Dropling",
+    "description": "A water conservation awareness game where players learn about sustainable practices through gameplay.",
+    "demoLink": "https://dropling.onrender.com/",
+    "githubLink": "https://github.com/sayandippaul/dropling-chatapp"
+  },
+  {
+    "title": "IRIS",
+    "description": "AI-powered plant disease detection system using CNN to classify and identify crop health issues from images.",
+    "demoLink": "https://sayandippaul.github.io/IRIS-Smart-Tutor/",
+    "githubLink": "https://github.com/sayandippaul/IRIS-Smart-Tutor"
+  },
+  {
+    "title": "CPC Education",
+    "description": "Online education and tutoring platform with course exploration, admission requests, fee management, and performance tracking.",
+    "demoLink": "https://cpc-education.vercel.app/",
+    "githubLink": "https://github.com/sayandippaul/cpceducationuser"
+  },
+  {
+    "title": "Med-AI",
+    "description": "AI-based healthcare assistant providing diagnosis support, symptom analysis, and patient record management.",
+    "demoLink": "https://med-ai-et9j.onrender.com",
+    "githubLink": "https://github.com/ArkaMandal16/Med-AI"
+  },
+  {
+    "title": "Cricket Fantasy Team Assistant",
+    "description": "ML-powered assistant that helps users select fantasy cricket teams using player statistics, averages, and strike rates.",
+    "demoLink": "",
+    "githubLink": "https://github.com/sayandippaul/IPL_Analysis_oops_aiml_2nd_project"
+  }
+
+  
+],
+
+    
+    "hobbies": [
+      "Currently Studying In KGEC at 4th year and Cleared Previous Year with 8.6 CGPA.",
+      "Having A experience in Development Field",
+      "Great interest in cricket."
+    ],
+
+    "sociallinks": [
+      { "name": "Twitter", "link": "https://twitter.com/sayandip126" },
+      { "name": "Facebook", "link": "https://www.facebook.com/sayandip.paul.54" },
+      { "name": "LinkedIn", "link": "https://www.linkedin.com/in/sayandip-paul-4b66aa220/" },
+      { "name": "Instagram", "link": "https://www.instagram.com/sayandippaul383/" },
+      { "name": "Discord", "link": "https://discord.com/sayandip#5911" },
+      { "name": "GitHub", "link": "https://github.com/sayandippaul" },
+      { "name": "Leetcode", "link": "https://leetcode.com/sayandip2003/" },
+      { "name": "GFG", "link": "https://auth.geeksforgeeks.org/user/sayandip126" },
+      { "name": "CodeChef", "link": "https://www.codechef.com/users/sayandip2003" },
+      { "name": "Codeforces", "link": "https://codeforces.com/profile/sayandip312003" },
+      { "name": "Devfolio", "link": "https://devfolio.co/@Sayandip" },
+      { "name": "Unstop", "link": "https://unstop.com/u/sandy2003" },
+      { "name": "Hackerearth", "link": "https://www.hackerearth.com/@sayandip126" },
+      { "name": "Newton Coding", "link": "https://my.newtonschool.co/user/sayandip126" },
+      { "name": "Atcoder", "link": "https://atcoder.jp/users/sayandip312003" },
+      { "name": "HackerRank", "link": "https://www.hackerrank.com/sayandip2003" }
+    ]
+
+  }
